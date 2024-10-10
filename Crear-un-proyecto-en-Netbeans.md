@@ -12,5 +12,11 @@ Los pasos para crear un proyecto en **NetBeans** son los siguientes:
 ## 4. Dirigirse a la parte que dice "TODO code application logic here" hacer click al final y presionar un enter.
 ![image](https://github.com/user-attachments/assets/a6deb8d5-44d3-42b0-a172-3de1105f9026)
 
-## 5.
-## 6.
+## 5. Escribir el siguiente código: "System.out.println("Hola mundo");" 
+![image](https://github.com/user-attachments/assets/5e81bdde-278f-4abb-90b8-440a425cf227)
+
+## 6. Dirigirse al proyecto e iniciarlo con Run File
+![image](https://github.com/user-attachments/assets/42dc876d-efba-40cd-9ea2-a59d52c24370)
+
+## 7. Disfruta tu Hola mundo
+![image](https://github.com/user-attachments/assets/34b8f738-130e-497c-b915-27ad239cf0d0)
