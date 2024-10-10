@@ -26,4 +26,4 @@ Dirigirse al proyecto e iniciarlo con Run File
 
 ## 7. Siete
 Disfruta tu Hola mundo
-![image](https://github.com/user-attachments/assets/34b8f738-130e-497c-b915-27ad239cf0d0)
+![image](https://github.com/user-attachments/assets/4b427129-78e9-4e51-86a5-aceb05cc0127)
