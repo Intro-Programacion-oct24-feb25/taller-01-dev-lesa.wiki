@@ -24,7 +24,7 @@ Escribir el siguiente código: "System.out.println("Hola mundo");"
 Dirigirse al proyecto e iniciarlo con Run File
 ![image](https://github.com/user-attachments/assets/42dc876d-efba-40cd-9ea2-a59d52c24370)
 
-## 7. Siete
+## 7. SIETE
 Disfruta tu Hola mundo
 
 ![image](https://github.com/user-attachments/assets/4b427129-78e9-4e51-86a5-aceb05cc0127)
