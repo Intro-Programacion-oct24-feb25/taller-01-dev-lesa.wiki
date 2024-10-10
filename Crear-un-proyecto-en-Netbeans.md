@@ -8,3 +8,8 @@ Los pasos para crear un proyecto en **NetBeans** son los siguientes:
 
 ## 3. Luego eliges el nombre para el proyecto y luego en finalizar.
 ![image](https://github.com/user-attachments/assets/504308bc-36c1-406e-b155-a0d87c39e879)
+
+## 4.
+
+## 5.
+## 6.
