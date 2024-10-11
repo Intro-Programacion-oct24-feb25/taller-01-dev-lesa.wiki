@@ -1,6 +1,6 @@
 # ¿Cómo instalar NetBeans?
 Los pasos para instalar NetBeans son los siguientes:
-# 1. Descargar Python
+# 1. Descargar NeatBeans
 Dirigirse al siguiente link: https://netbeans.apache.org/front/main/download/archive/
 ![image](https://github.com/user-attachments/assets/17cada62-465d-4885-a16a-08ebbc5721d0)
 
