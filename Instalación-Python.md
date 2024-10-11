@@ -1,5 +1,5 @@
 # ¿Cómo instalar python?
-Los pasos para crear un proyecto en NetBeans son los siguientes:
+Los pasos para instalar Python son los siguientes:
 # 1. Descargar Python
 Dirigirse al siguiente link: https://www.python.org/
 ![image](https://github.com/user-attachments/assets/943925c5-bde0-44fa-963d-57b5bc2daa2d)
