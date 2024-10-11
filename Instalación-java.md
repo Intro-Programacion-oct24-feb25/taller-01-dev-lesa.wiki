@@ -10,7 +10,7 @@ Luego elegir la versión de preferencia.
 Abrir el archivo descargado
 ![image](https://github.com/user-attachments/assets/32847dc0-6d80-4dc6-9f2b-d06a5a3ee065)
  
-# 3.
+# 3. Instalación 
 Elegir la ruta de instalación
 
 ![image](https://github.com/user-attachments/assets/1878c7cb-afaf-48d5-a17d-65a96cad3f70)
