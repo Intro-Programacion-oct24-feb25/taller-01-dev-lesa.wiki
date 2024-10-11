@@ -28,6 +28,6 @@ Luego hacer click en next y luego Instalar
 # 4. Fin
 **Ya tienes NeatBeans instalado**
 
-Dar click en close
+Dar click en finish
 
 ![image](https://github.com/user-attachments/assets/43fd9be0-f62a-49fa-9187-66857b7d0923)
