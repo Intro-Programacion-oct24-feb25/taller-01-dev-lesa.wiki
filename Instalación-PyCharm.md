@@ -30,5 +30,4 @@ Al momento que el equipo se encienda hay que iniciar PyCharm, tienes que activar
 
 # 4. Fin
 **luego de activar PyCharm con la cuenta, ya se puede usar**
-![image](https://github.com/user-attachments/assets/f9fd5c03-71a7-4f67-9890-9b4e8d6afa48)
-
+![image](https://github.com/user-attachments/assets/6aaa1e38-7b93-41b3-9287-57df86771d5b)
