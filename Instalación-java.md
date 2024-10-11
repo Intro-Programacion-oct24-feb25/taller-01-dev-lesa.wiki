@@ -1,5 +1,5 @@
 # ¿Cómo instalar java?
-Los pasos para crear un proyecto en NetBeans son los siguientes:
+Los pasos para instalar java son los siguientes:
 # 1. Descargar java
 Dirigirse al siguiente link: https://www.oracle.com/java/technologies/downloads/#jdk23-windows
 ![image](https://github.com/user-attachments/assets/a0c9aa8c-670f-4d88-acf9-59e3a73639d0)
