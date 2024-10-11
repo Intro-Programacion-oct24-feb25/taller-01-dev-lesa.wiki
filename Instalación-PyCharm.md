@@ -25,5 +25,10 @@ Seleccionar si se quiere reiniciar el equipo ahora o después
 
 ![image](https://github.com/user-attachments/assets/cad29aee-4797-4de2-9521-fdb9106860a3)
 
+Al momento que el equipo se encienda hay que iniciar PyCharm, tienes que activarlo con la cuenta con que iniciaste sesión
+![image](https://github.com/user-attachments/assets/4627c67b-8586-40f8-abed-f122650a3a8f)
+
 # 4. Fin
-**Al momento que el equipo se encienda, ya tendrás PyCharm correctamente instalado**
+**luego de activar PyCharm con la cuenta, ya se puede usar**
+![image](https://github.com/user-attachments/assets/f9fd5c03-71a7-4f67-9890-9b4e8d6afa48)
+
