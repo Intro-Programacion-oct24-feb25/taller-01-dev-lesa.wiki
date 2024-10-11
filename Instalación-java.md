@@ -19,5 +19,6 @@ Dar click en siguiente
 
 # 4. Fin
 **Ya tienes java instalado**
-Para mas informacion dar click en next steps. De lo contrario, hacer click en siguiente
+
+Para mas información dar click en next steps. De lo contrario, hacer click en Close
 ![image](https://github.com/user-attachments/assets/95031abb-24ac-4b64-bd1c-4257c24729fe)
