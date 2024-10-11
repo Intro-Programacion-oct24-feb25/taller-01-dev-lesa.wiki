@@ -26,8 +26,8 @@ seleccionar la ruta de instalación de NeatBeans y la ruta de java (previamente 
 Luego hacer click en next y luego Instalar
 
 # 4. Fin
-**Ya tienes Python instalado**
+**Ya tienes NeatBeans instalado**
 
 Dar click en close
 
-![image](https://github.com/user-attachments/assets/e4168680-29f8-473e-a740-ca54a07edd42)
+![image](https://github.com/user-attachments/assets/43fd9be0-f62a-49fa-9187-66857b7d0923)
