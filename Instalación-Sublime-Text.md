@@ -15,11 +15,9 @@ Seleccionar la ubicación e donde se instalara
 
 ![image](https://github.com/user-attachments/assets/ed5085b4-6b68-419e-be3d-6cb82905def3)
 
-Dar click en Install now
+Luego marcar la casilla, dar click en next y luego en instalar
 
 ![image](https://github.com/user-attachments/assets/cdc295e0-14aa-4864-93d9-82dd3613d7b2)
-
-Luego marcar la casilla, dar click en next y luego en instalar
 
 # 4. Fin
 **Ya tienes Sublime Text instalado**
